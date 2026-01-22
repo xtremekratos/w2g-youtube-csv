@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "W2G YouTube Playlist Exporter",
+  "version": "1.0",
+  "description": "Export Watch2Gether YouTube playlist to CSV",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://*.w2g.tv/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
